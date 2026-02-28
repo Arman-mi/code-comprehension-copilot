@@ -1,0 +1,34 @@
+{
+  "name": "comprehension-copilot",
+  "displayName": "Comprehension Copilot",
+  "description": "Whiteboard-style function comprehension panel (MVP).",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onCommand:comprehensionCopilot.explainFunction"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "comprehensionCopilot.explainFunction",
+        "title": "Comprehension: Explain Function at Cursor"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "tsc -p .",
+    "watch": "tsc -watch -p .",
+    "lint": "echo \"(optional) add eslint\""
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.5"
+  }
+}
